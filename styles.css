@@ -6,14 +6,14 @@
 }
 
 :root {
-    --primary: #6366f1;
-    --primary-dark: #4f46e5;
-    --secondary: #8b5cf6;
-    --dark: #1e293b;
-    --light: #f8fafc;
+    --primary: #1e3a8a;
+    --primary-dark: #1e40af;
+    --secondary: #3b82f6;
+    --dark: #0f172a;
+    --light: #f1f5f9;
     --gray: #64748b;
     --white: #ffffff;
-    --gradient: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+    --gradient: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
 }
 
 body {
@@ -115,7 +115,7 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
     color: var(--white);
     text-align: center;
     padding: 0 20px;
@@ -134,7 +134,7 @@ body {
 }
 
 .highlight {
-    background: linear-gradient(135deg, #ffd700 0%, #ff6b6b 100%);
+    background: linear-gradient(135deg, #60a5fa 0%, #93c5fd 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -244,7 +244,13 @@ section {
     height: 300px;
     border-radius: 50%;
     overflow: hidden;
-    box-shadow: 0 20px 40px rgba(99, 102, 241, 0.3);
+    box-shadow: 0 20px 40px rgba(30, 58, 138, 0.3);
+}
+
+.profile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .about-text h3 {
@@ -310,7 +316,7 @@ section {
 
 .project-image {
     height: 200px;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
     display: flex;
     align-items: center;
     justify-content: center;

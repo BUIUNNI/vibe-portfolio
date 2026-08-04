@@ -6,21 +6,19 @@
 }
 
 :root {
-    --primary: #1e3a8a;
-    --primary-dark: #1e40af;
-    --secondary: #3b82f6;
-    --dark: #0f172a;
-    --light: #f1f5f9;
-    --gray: #64748b;
+    --primary: #111111;
+    --secondary: #737373;
+    --background: #FAFAFA;
+    --accent: #9CAF88;
     --white: #ffffff;
-    --gradient: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+    --gradient: linear-gradient(135deg, #9CAF88 0%, #7A9A6F 100%);
 }
 
 body {
     font-family: 'Noto Sans KR', sans-serif;
     line-height: 1.6;
-    color: var(--dark);
-    background-color: var(--white);
+    color: var(--primary);
+    background-color: var(--background);
     overflow-x: hidden;
 }
 
@@ -37,7 +35,7 @@ body {
     width: 100%;
     background: rgba(255, 255, 255, 0.95);
     backdrop-filter: blur(10px);
-    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 2px 20px rgba(156, 175, 136, 0.15);
     z-index: 1000;
     transition: all 0.3s ease;
 }
@@ -69,7 +67,7 @@ body {
 
 .nav-menu a {
     text-decoration: none;
-    color: var(--dark);
+    color: var(--primary);
     font-weight: 500;
     transition: color 0.3s ease;
     position: relative;
@@ -104,7 +102,7 @@ body {
 .nav-toggle span {
     width: 25px;
     height: 3px;
-    background: var(--dark);
+    background: var(--primary);
     transition: all 0.3s ease;
 }
 
@@ -115,7 +113,7 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+    background: var(--gradient);
     color: var(--white);
     text-align: center;
     padding: 0 20px;
@@ -134,7 +132,7 @@ body {
 }
 
 .highlight {
-    background: linear-gradient(135deg, #60a5fa 0%, #93c5fd 100%);
+    background: linear-gradient(135deg, #B8D4A8 0%, #9CAF88 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -224,7 +222,7 @@ section {
 
 /* 소개 섹션 */
 .about {
-    background: var(--light);
+    background: var(--background);
 }
 
 .about-content {
@@ -244,7 +242,7 @@ section {
     height: 300px;
     border-radius: 50%;
     overflow: hidden;
-    box-shadow: 0 20px 40px rgba(30, 58, 138, 0.3);
+    box-shadow: 0 20px 40px rgba(156, 175, 136, 0.3);
 }
 
 .profile-image {
@@ -256,11 +254,11 @@ section {
 .about-text h3 {
     font-size: 1.8rem;
     margin-bottom: 1rem;
-    color: var(--dark);
+    color: var(--primary);
 }
 
 .about-text p {
-    color: var(--gray);
+    color: var(--secondary);
     margin-bottom: 1rem;
     line-height: 1.8;
 }
@@ -286,13 +284,13 @@ section {
 }
 
 .stat-label {
-    color: var(--gray);
+    color: var(--secondary);
     font-size: 0.9rem;
 }
 
 /* 프로젝트 섹션 */
 .projects {
-    background: var(--white);
+    background: var(--background);
 }
 
 .projects-grid {
@@ -305,18 +303,18 @@ section {
     background: var(--white);
     border-radius: 15px;
     overflow: hidden;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 10px 30px rgba(156, 175, 136, 0.2);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .project-card:hover {
     transform: translateY(-10px);
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 20px 40px rgba(156, 175, 136, 0.3);
 }
 
 .project-image {
     height: 200px;
-    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+    background: var(--gradient);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -335,11 +333,11 @@ section {
 .project-content h3 {
     font-size: 1.3rem;
     margin-bottom: 0.5rem;
-    color: var(--dark);
+    color: var(--primary);
 }
 
 .project-content p {
-    color: var(--gray);
+    color: var(--secondary);
     margin-bottom: 1rem;
     font-size: 0.95rem;
 }
@@ -352,7 +350,7 @@ section {
 }
 
 .tag {
-    background: var(--light);
+    background: var(--background);
     color: var(--primary);
     padding: 5px 12px;
     border-radius: 20px;
@@ -368,12 +366,12 @@ section {
 }
 
 .project-link:hover {
-    color: var(--primary-dark);
+    color: var(--accent);
 }
 
 /* 경력사항 섹션 */
 .skills {
-    background: var(--light);
+    background: var(--background);
 }
 
 .timeline {
@@ -412,7 +410,7 @@ section {
     background: var(--white);
     border: 4px solid var(--primary);
     border-radius: 50%;
-    box-shadow: 0 0 0 4px rgba(30, 58, 138, 0.2);
+    box-shadow: 0 0 0 4px rgba(156, 175, 136, 0.3);
     z-index: 1;
 }
 
@@ -420,13 +418,13 @@ section {
     background: var(--white);
     padding: 2rem;
     border-radius: 15px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 10px 30px rgba(156, 175, 136, 0.15);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .timeline-content:hover {
     transform: translateX(10px);
-    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 15px 40px rgba(156, 175, 136, 0.2);
 }
 
 .timeline-header {
@@ -435,12 +433,12 @@ section {
     align-items: center;
     margin-bottom: 1.5rem;
     padding-bottom: 1rem;
-    border-bottom: 2px solid var(--light);
+    border-bottom: 2px solid var(--background);
 }
 
 .timeline-title {
     font-size: 1.5rem;
-    color: var(--dark);
+    color: var(--primary);
     margin: 0;
 }
 
@@ -471,7 +469,7 @@ section {
 }
 
 .detail-value {
-    color: var(--gray);
+    color: var(--secondary);
     flex: 1;
 }
 
@@ -485,7 +483,7 @@ section {
     padding: 10px 0;
     padding-left: 20px;
     position: relative;
-    color: var(--gray);
+    color: var(--secondary);
 }
 
 .lecture-item::before {
@@ -499,7 +497,7 @@ section {
 
 /* 연락처 섹션 */
 .contact {
-    background: var(--white);
+    background: var(--background);
 }
 
 .contact-content {
@@ -511,11 +509,11 @@ section {
 .contact-info h3 {
     font-size: 1.8rem;
     margin-bottom: 1rem;
-    color: var(--dark);
+    color: var(--primary);
 }
 
 .contact-info p {
-    color: var(--gray);
+    color: var(--secondary);
     margin-bottom: 2rem;
 }
 
@@ -530,7 +528,7 @@ section {
     display: flex;
     align-items: center;
     gap: 1rem;
-    color: var(--gray);
+    color: var(--secondary);
 }
 
 .contact-icon {
@@ -544,8 +542,8 @@ section {
 
 .social-link {
     padding: 10px 20px;
-    background: var(--light);
-    color: var(--dark);
+    background: var(--background);
+    color: var(--primary);
     text-decoration: none;
     border-radius: 8px;
     font-weight: 500;
@@ -567,7 +565,7 @@ section {
 .form-group textarea {
     width: 100%;
     padding: 15px;
-    border: 2px solid var(--light);
+    border: 2px solid var(--background);
     border-radius: 8px;
     font-family: inherit;
     font-size: 1rem;
@@ -586,7 +584,7 @@ section {
 
 /* 푸터 */
 .footer {
-    background: var(--dark);
+    background: var(--primary);
     color: var(--white);
     padding: 2rem 0;
     text-align: center;

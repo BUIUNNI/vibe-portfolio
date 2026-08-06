@@ -6,21 +6,21 @@
 }
 
 :root {
-    --primary: #1e3a8a;
-    --primary-dark: #1e40af;
-    --secondary: #3b82f6;
-    --dark: #0f172a;
-    --light: #f1f5f9;
-    --gray: #64748b;
+    --primary: #87A878;
+    --primary-dark: #6B8F5D;
+    --secondary: #737373;
+    --dark: #111111;
+    --light: #FAFAFA;
+    --gray: #737373;
     --white: #ffffff;
-    --gradient: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+    --gradient: linear-gradient(135deg, #87A878 0%, #6B8F5D 100%);
 }
 
 body {
     font-family: 'Noto Sans KR', sans-serif;
     line-height: 1.6;
     color: var(--dark);
-    background-color: var(--white);
+    background-color: var(--light);
     overflow-x: hidden;
 }
 
@@ -115,7 +115,7 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+    background: linear-gradient(135deg, #87A878 0%, #6B8F5D 100%);
     color: var(--white);
     text-align: center;
     padding: 0 20px;
@@ -134,7 +134,7 @@ body {
 }
 
 .highlight {
-    background: linear-gradient(135deg, #60a5fa 0%, #93c5fd 100%);
+    background: linear-gradient(135deg, #87A878 0%, #A8C89B 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -295,41 +295,51 @@ section {
     background: var(--white);
 }
 
-.projects-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 2rem;
+.projects-list {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
 }
 
-.project-card {
+.project-item {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
     background: var(--white);
-    border-radius: 15px;
+    border-radius: 20px;
     overflow: hidden;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.project-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+.project-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+.project-item.reverse {
+    flex-direction: row-reverse;
 }
 
 .project-image {
-    height: 200px;
-    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+    flex: 1;
+    height: 300px;
+    background: linear-gradient(135deg, #87A878 0%, #6B8F5D 100%);
     display: flex;
     align-items: center;
     justify-content: center;
+    min-width: 300px;
 }
 
 .project-placeholder {
     color: var(--white);
-    font-size: 1.2rem;
+    font-size: 1.5rem;
     font-weight: 600;
 }
 
 .project-content {
-    padding: 1.5rem;
+    flex: 1;
+    padding: 2.5rem;
 }
 
 .project-content h3 {
@@ -424,6 +434,38 @@ section {
     background: var(--gradient);
     border-radius: 4px;
     transition: width 1s ease;
+}
+
+.skill-95 {
+    width: 95%;
+}
+
+.skill-90 {
+    width: 90%;
+}
+
+.skill-85 {
+    width: 85%;
+}
+
+.skill-80 {
+    width: 80%;
+}
+
+.skill-75 {
+    width: 75%;
+}
+
+.skill-70 {
+    width: 70%;
+}
+
+.skill-65 {
+    width: 65%;
+}
+
+.skill-60 {
+    width: 60%;
 }
 
 /* 연락처 섹션 */
@@ -617,6 +659,20 @@ section {
 
     .skills-grid {
         grid-template-columns: 1fr;
+    }
+
+    .project-item {
+        flex-direction: column;
+    }
+
+    .project-item.reverse {
+        flex-direction: column;
+    }
+
+    .project-image {
+        width: 100%;
+        min-width: auto;
+        height: 200px;
     }
 }
 
